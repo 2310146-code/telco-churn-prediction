@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1
+Majority class (dummy),0.735,0.0,0.0,0.0
+Logistic Regression,0.739,0.505,0.786,0.615
+Decision Tree,0.756,0.527,0.791,0.632
