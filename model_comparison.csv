@@ -1,0 +1,12 @@
+Model,Features,CV F1 (train),CV F1 std (train),Test Accuracy,Test Precision,Test Recall,Test F1
+Majority class (dummy),Phase 2 features,0.0,0.0,0.735,0.0,0.0,0.0
+Logistic Regression,Phase 2 features,0.629,0.021,0.739,0.505,0.786,0.615
+Decision Tree (depth 5),Phase 2 features,0.611,0.01,0.756,0.527,0.791,0.632
+Logistic Regression,Engineered features,0.626,0.02,0.733,0.498,0.791,0.612
+Random Forest (default),Engineered features,0.546,0.032,0.782,0.615,0.479,0.538
+XGBoost (default),Engineered features,0.627,0.015,0.754,0.524,0.778,0.626
+"Logistic Regression (tuned, GridSearchCV)",Engineered features,0.633,0.023,0.747,0.515,0.781,0.621
+"Random Forest (tuned, RandomizedSearchCV)",Engineered features,0.635,0.01,0.762,0.535,0.773,0.632
+"XGBoost (tuned, RandomizedSearchCV)",Engineered features,0.635,0.013,0.759,0.531,0.767,0.628
+"FINAL: Random Forest (tuned, RandomizedSearchCV), threshold 0.50",Engineered features,0.635,,0.762,0.535,0.773,0.632
+"FINAL: Random Forest (tuned, RandomizedSearchCV), threshold 0.67",Engineered features,0.635,,0.797,0.619,0.612,0.616

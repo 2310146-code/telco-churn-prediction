@@ -1,0 +1,5 @@
+Feature setup,CV accuracy,CV accuracy std,CV F1,CV F1 std
+Phase 2 features,0.749,0.014,0.629,0.021
++ engineered features,0.748,0.013,0.626,0.02
+"+ engineered + SelectKBest (mutual info, k=20)",0.743,0.012,0.622,0.016
++ engineered + PCA (95% variance),0.753,0.011,0.626,0.019

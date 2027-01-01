@@ -1,0 +1,11 @@
+Variable,Group,Customers,Actual churners,Caught,Missed,Recall,False alarms
+Contract,Month-to-month,773,329,229,100,0.696,141
+Contract,One year,300,36,0,36,0.0,0
+Contract,Two year,336,9,0,9,0.0,0
+TenureGroup,0-12 months,449,215,166,49,0.772,88
+TenureGroup,13-24 months,206,60,37,23,0.617,29
+TenureGroup,25-48 months,304,64,23,41,0.359,23
+TenureGroup,49-72 months,450,35,3,32,0.086,1
+InternetService,DSL,484,97,43,54,0.443,25
+InternetService,Fiber optic,613,252,186,66,0.738,116
+InternetService,No,312,25,0,25,0.0,0

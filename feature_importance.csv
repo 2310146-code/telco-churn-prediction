@@ -1,0 +1,36 @@
+Feature,MutualInformation,RF_Importance
+Contract_Month-to-month,0.0926,0.1363
+FiberMonthToMonth,0.0862,0.1098
+tenure,0.0711,0.1037
+Contract_Two year,0.0605,0.0779
+TotalCharges,0.039,0.0712
+MonthlyCharges,0.0512,0.0648
+AvgMonthlyCharge,0.0331,0.064
+InternetService_Fiber optic,0.0493,0.049
+TenureGroup_0-12 months,0.047,0.0446
+PaymentMethod_Electronic check,0.0461,0.0412
+InternetService_No,0.0318,0.029
+TenureGroup_49-72 months,0.0371,0.0249
+Contract_One year,0.0184,0.0193
+PaperlessBilling_Yes,0.0205,0.014
+InternetService_DSL,0.0086,0.014
+OnlineSecurity_Yes,0.0165,0.0139
+NumAddOns,0.028,0.0134
+AutoPay,0.0249,0.0133
+TechSupport_Yes,0.0148,0.0108
+StreamingMovies_Yes,0.002,0.0074
+StreamingTV_Yes,0.0026,0.0068
+Dependents_Yes,0.0151,0.0061
+OnlineBackup_Yes,0.0035,0.0061
+TenureGroup_25-48 months,0.0032,0.006
+gender_Male,0.0,0.0059
+HasFamily,0.0127,0.0058
+Partner_Yes,0.0107,0.0056
+MultipleLines_Yes,0.001,0.0055
+PaymentMethod_Mailed check,0.0042,0.0051
+SeniorCitizen,0.0099,0.005
+PaymentMethod_Bank transfer (automatic),0.0085,0.0044
+PhoneService_Yes,0.0002,0.0042
+DeviceProtection_Yes,0.0019,0.004
+PaymentMethod_Credit card (automatic),0.0104,0.0036
+TenureGroup_13-24 months,0.0002,0.0034

@@ -1,0 +1,28 @@
+Column,Role,Type,Allowed values / range,Description,Cleaning applied
+customerID,Identifier,object,7043 unique IDs,Unique ID of the customer (not used for modelling),Dropped before modelling (identifier only)
+gender,Feature,object,"Female, Male",Gender of the customer (Female or Male),
+SeniorCitizen,Feature,int64,"0, 1","Whether the customer is a senior citizen (1 = yes, 0 = no)","None (stored as 0/1, while other yes/no columns use words)"
+Partner,Feature,object,"No, Yes",Whether the customer has a partner,
+Dependents,Feature,object,"No, Yes","Whether the customer has dependents, such as children",
+tenure,Feature,int64,0 to 72,Number of months the customer has been with the company,Checked for outliers (IQR rule): none found
+PhoneService,Feature,object,"No, Yes",Whether the customer has phone service,
+MultipleLines,Feature,object,"No, Yes",Whether the customer has more than one phone line,'No phone service' replaced with 'No'
+InternetService,Feature,object,"DSL, Fiber optic, No","Type of internet service (DSL, Fiber optic, or No)",
+OnlineSecurity,Feature,object,"No, Yes",Whether the customer has the online security add-on,'No internet service' replaced with 'No'
+OnlineBackup,Feature,object,"No, Yes",Whether the customer has the online backup add-on,'No internet service' replaced with 'No'
+DeviceProtection,Feature,object,"No, Yes",Whether the customer has the device protection add-on,'No internet service' replaced with 'No'
+TechSupport,Feature,object,"No, Yes",Whether the customer has the tech support add-on,'No internet service' replaced with 'No'
+StreamingTV,Feature,object,"No, Yes",Whether the customer streams TV through the company's internet,'No internet service' replaced with 'No'
+StreamingMovies,Feature,object,"No, Yes",Whether the customer streams movies through the company's internet,'No internet service' replaced with 'No'
+Contract,Feature,object,"Month-to-month, One year, Two year","Contract type (Month-to-month, One year, or Two year)",
+PaperlessBilling,Feature,object,"No, Yes",Whether the customer receives paperless bills,
+PaymentMethod,Feature,object,"Bank transfer (automatic), Credit card (automatic), Electronic check, Mailed check","How the customer pays (electronic check, mailed check, bank transfer or credit card)",
+MonthlyCharges,Feature,float64,18.25 to 118.75,Amount charged to the customer each month,Checked for outliers (IQR rule): none found
+TotalCharges,Feature,float64,0 to 8684.8,Total amount charged to the customer so far,"Converted from text to number; 11 blanks filled with 0 (new customers, tenure = 0); no outliers found"
+NumAddOns,Engineered feature,int64,0 to 6,Number of add-on services the customer has (0 to 6),"Engineered: count of 'Yes' in OnlineSecurity, OnlineBackup, DeviceProtection, TechSupport, StreamingTV and StreamingMovies"
+AvgMonthlyCharge,Engineered feature,float64,13.78 to 121.4,Average amount paid per month of tenure so far,Engineered: TotalCharges / tenure; for new customers (tenure = 0) the monthly charge is used
+TenureGroup,Engineered feature,object,"0-12 months, 13-24 months, 25-48 months, 49-72 months","Tenure band of the customer (0-12, 13-24, 25-48 or 49-72 months)",Engineered: tenure cut into four bands
+HasFamily,Engineered feature,int64,"0, 1","Whether the customer has a partner or dependents (1 = yes, 0 = no)",Engineered: 1 if Partner or Dependents is 'Yes'
+AutoPay,Engineered feature,int64,"0, 1","Whether the customer pays automatically by bank transfer or credit card (1 = yes, 0 = no)",Engineered: 1 if PaymentMethod contains 'automatic'
+FiberMonthToMonth,Engineered feature,int64,"0, 1","Whether the customer has fiber optic internet on a month-to-month contract (1 = yes, 0 = no)",Engineered: 1 if InternetService is 'Fiber optic' and Contract is 'Month-to-month'
+Churn,Target,object,"No, Yes",Target: whether the customer left the company (Yes or No),Kept as Yes/No in this file; converted to 1/0 later in the modelling step

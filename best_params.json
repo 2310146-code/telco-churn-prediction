@@ -1,0 +1,19 @@
+{
+  "Logistic Regression (tuned, GridSearchCV)": {
+    "model__C": 0.01
+  },
+  "Random Forest (tuned, RandomizedSearchCV)": {
+    "model__n_estimators": 500,
+    "model__min_samples_leaf": 10,
+    "model__max_features": 0.5,
+    "model__max_depth": 6
+  },
+  "XGBoost (tuned, RandomizedSearchCV)": {
+    "model__subsample": 0.8,
+    "model__n_estimators": 200,
+    "model__min_child_weight": 3,
+    "model__max_depth": 6,
+    "model__learning_rate": 0.03,
+    "model__colsample_bytree": 1.0
+  }
+}
